@@ -7,3 +7,5 @@ scikit-learn
 requests
 beautifulsoup4
 seaborn
+playwright
+undetected-chromedriver

@@ -2,7 +2,7 @@ import pandas as pd
 import glob
 import os
 
-def merge_flight_reports(base_dir="02_05_day", output_name="FINAL_COMBINED_REPORT_02_05.csv"):
+def merge_flight_reports(base_dir="06_05_day", output_name="FINAL_COMBINED_REPORT_06_05.csv"):
     # 1. Используем паттерн '**/*.csv' для рекурсивного поиска во всех подпапках
     # Это найдет файлы типа one_day/URA/URA_SCO_20260422.csv и т.д.
     search_pattern = os.path.join(base_dir, "**", "*.csv")
@@ -51,4 +51,4 @@ def merge_flight_reports(base_dir="02_05_day", output_name="FINAL_COMBINED_REPOR
 
 if __name__ == "__main__":
     # Запускаем, указывая папку 'one_day' как начальную точку
-    merge_flight_reports("02_05_day")
+    merge_flight_reports("06_05_day")
